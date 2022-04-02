@@ -1,0 +1,1 @@
+Aidez-nous à rédiger cette encyclopédie et devenez rédacteur !
